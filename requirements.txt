@@ -1,0 +1,8 @@
+vk_api
+pandas
+numpy
+matplotlib
+scikit-learn
+xgboost
+tensorflow
+requests
